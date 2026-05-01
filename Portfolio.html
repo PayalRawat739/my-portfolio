@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      background: #1e293b;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      color: #94a3b8;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+      background: #020617;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      margin-top: 30px;
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      background: #38bdf8;
+      color: black;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>PAYAL RAWAT</h1>
+  <p>Web Developer | HTML | CSS | JavaScript | Python</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate web developer who builds responsive and user-friendly websites.
+    I love coding and learning new technologies.
+  </p>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+
+  <div class="projects">
+    <div class="card">
+      <h3>Digital Clock</h3>
+      <p>Built using HTML, CSS, JavaScript.</p>
+    </div>
+
+    <div class="card">
+      <h3>Calculator App</h3>
+      <p>Simple calculator with modern UI.</p>
+    </div>
+
+    <div class="card">
+      <h3>Application Form</h3>
+      <p>Responsive form with validation.</p>
+    </div>
+    
+     <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>Responsive form with validation.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Email: payalrawat7307@gmail.com</p>
+  <p>GitHub: https://github.com/payalrawat739</p>
+  <br>
+  <button onclick="sayHello()">Say Hello</button>
+</section>
+
+<footer>
+  <p>© 2026 PAYAL RAWAT</p>
+</footer>
+
+<script>
+  function sayHello() {
+    alert("Thanks for visiting my portfolio!");
+  }
+</script>
+
+</body>
+</html>

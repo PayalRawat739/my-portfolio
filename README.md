@@ -14,7 +14,8 @@ This is my personal portfolio website built using HTML, CSS, and JavaScript.
 - JavaScript
 
 ## Live Demo
-https://yourusername.github.io/portfolio-website
+https://payalrawat739.github.io/portfolio-website
 
 ## Author
 Payal Rawat
+GitHub: https://github.com/PayalRawat739
